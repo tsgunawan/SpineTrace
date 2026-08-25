@@ -1,0 +1,11 @@
+{
+  "pose_shape": [
+    1493,
+    300,
+    17,
+    3
+  ],
+  "nonfinite_total": 0,
+  "confidence_min": 0.014340804889798164,
+  "confidence_max": 1.0639774799346924
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "cached normalized pose plus cached silhouette descriptors; not end-to-end",
+  "feature_construction_ms_median": 0.06290001329034567,
+  "feature_construction_ms_iqr": [
+    0.061400001868605614,
+    0.06562500493600965
+  ],
+  "scaling_plus_svm_ms_median": 0.21635007578879595,
+  "scaling_plus_svm_ms_iqr": [
+    0.21254998864606023,
+    0.22332498338073492
+  ],
+  "repetitions": 200,
+  "excluded": [
+    "video acquisition",
+    "video decoding",
+    "ViTPose",
+    "silhouette extraction"
+  ],
+  "model_file_bytes": 354709
+}

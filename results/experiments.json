@@ -1,0 +1,1536 @@
+[
+  {
+    "task_classes": 3,
+    "model": "rbf_svm",
+    "feature_set": "pose_mean_51",
+    "feature_dim": 51,
+    "best_inner_score": 0.7003423118493455,
+    "best_params": {
+      "clf__C": 100,
+      "clf__gamma": 0.01
+    },
+    "threshold_f1_oof": null,
+    "threshold_sensitivity_0_90_oof": null,
+    "fit_seconds": 1.8979760999791324,
+    "metrics": {
+      "n": 749,
+      "accuracy": 0.7022696929238985,
+      "balanced_accuracy": 0.6869081231007385,
+      "macro_f1": 0.6580335941795042,
+      "confusion_matrix": [
+        [
+          190,
+          9,
+          5
+        ],
+        [
+          60,
+          59,
+          7
+        ],
+        [
+          106,
+          36,
+          277
+        ]
+      ],
+      "class_0_precision": 0.5337078651685393,
+      "class_0_recall": 0.9313725490196079,
+      "class_0_f1": 0.6785714285714286,
+      "class_0_support": 204,
+      "class_1_precision": 0.5673076923076923,
+      "class_1_recall": 0.46825396825396826,
+      "class_1_f1": 0.5130434782608696,
+      "class_1_support": 126,
+      "class_2_precision": 0.9584775086505191,
+      "class_2_recall": 0.6610978520286396,
+      "class_2_f1": 0.7824858757062146,
+      "class_2_support": 419,
+      "macro_ovr_auc": 0.8692848374558472
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.6715287049399199,
+        0.7316421895861148
+      ],
+      "balanced_accuracy": [
+        0.6542141133833539,
+        0.7207672793328416
+      ],
+      "class_0_f1": [
+        0.6493055555555556,
+        0.7095617884250475
+      ],
+      "class_0_precision": [
+        0.5039994694960213,
+        0.5663742390915136
+      ],
+      "class_0_recall": [
+        0.8921568627450981,
+        0.9656862745098039
+      ],
+      "class_1_f1": [
+        0.431924882629108,
+        0.5868004204726692
+      ],
+      "class_1_precision": [
+        0.48148148148148145,
+        0.655922379032258
+      ],
+      "class_1_recall": [
+        0.38095238095238093,
+        0.5555555555555556
+      ],
+      "class_2_f1": [
+        0.7481926779493311,
+        0.8154296718286127
+      ],
+      "class_2_precision": [
+        0.9340277777777778,
+        0.9796610169491525
+      ],
+      "class_2_recall": [
+        0.6157517899761337,
+        0.7064439140811456
+      ],
+      "macro_f1": [
+        0.6228534258078597,
+        0.692520123497091
+      ],
+      "macro_ovr_auc": [
+        0.8488272962420559,
+        0.889086023418285
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping."
+  },
+  {
+    "task_classes": 3,
+    "model": "rbf_svm",
+    "feature_set": "pose_mean_sd_102",
+    "feature_dim": 102,
+    "best_inner_score": 0.6974860330721001,
+    "best_params": {
+      "clf__C": 100,
+      "clf__gamma": 0.001
+    },
+    "threshold_f1_oof": null,
+    "threshold_sensitivity_0_90_oof": null,
+    "fit_seconds": 0.22890229988843203,
+    "metrics": {
+      "n": 749,
+      "accuracy": 0.7369826435246996,
+      "balanced_accuracy": 0.7402261620638709,
+      "macro_f1": 0.7018712987971162,
+      "confusion_matrix": [
+        [
+          187,
+          11,
+          6
+        ],
+        [
+          42,
+          78,
+          6
+        ],
+        [
+          69,
+          63,
+          287
+        ]
+      ],
+      "class_0_precision": 0.62751677852349,
+      "class_0_recall": 0.9166666666666666,
+      "class_0_f1": 0.7450199203187251,
+      "class_0_support": 204,
+      "class_1_precision": 0.5131578947368421,
+      "class_1_recall": 0.6190476190476191,
+      "class_1_f1": 0.5611510791366906,
+      "class_1_support": 126,
+      "class_2_precision": 0.959866220735786,
+      "class_2_recall": 0.684964200477327,
+      "class_2_f1": 0.7994428969359332,
+      "class_2_support": 419,
+      "macro_ovr_auc": 0.8899616921100323
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.7049399198931909,
+        0.7676902536715621
+      ],
+      "balanced_accuracy": [
+        0.7054239628760547,
+        0.7739036280117988
+      ],
+      "class_0_f1": [
+        0.7114604421735917,
+        0.7796020408163264
+      ],
+      "class_0_precision": [
+        0.5903145161290323,
+        0.6714298607529654
+      ],
+      "class_0_recall": [
+        0.8774509803921569,
+        0.9509803921568627
+      ],
+      "class_1_f1": [
+        0.49469964664310956,
+        0.6222222222222222
+      ],
+      "class_1_precision": [
+        0.4518023707734163,
+        0.5781276573129251
+      ],
+      "class_1_recall": [
+        0.531547619047619,
+        0.7063492063492064
+      ],
+      "class_2_f1": [
+        0.7648725212464589,
+        0.8312765532063777
+      ],
+      "class_2_precision": [
+        0.9366197183098591,
+        0.9796610169491525
+      ],
+      "class_2_recall": [
+        0.6395584725536992,
+        0.7303102625298329
+      ],
+      "macro_f1": [
+        0.6675933423317084,
+        0.7353572088423218
+      ],
+      "macro_ovr_auc": [
+        0.8700638777445419,
+        0.9084659192943567
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping."
+  },
+  {
+    "task_classes": 3,
+    "model": "rbf_svm",
+    "feature_set": "silhouette_3",
+    "feature_dim": 3,
+    "best_inner_score": 0.343154610163542,
+    "best_params": {
+      "clf__C": 100,
+      "clf__gamma": "scale"
+    },
+    "threshold_f1_oof": null,
+    "threshold_sensitivity_0_90_oof": null,
+    "fit_seconds": 0.3234673999249935,
+    "metrics": {
+      "n": 749,
+      "accuracy": 0.3684913217623498,
+      "balanced_accuracy": 0.3772667645684633,
+      "macro_f1": 0.35194944504569675,
+      "confusion_matrix": [
+        [
+          91,
+          46,
+          67
+        ],
+        [
+          48,
+          44,
+          34
+        ],
+        [
+          184,
+          94,
+          141
+        ]
+      ],
+      "class_0_precision": 0.28173374613003094,
+      "class_0_recall": 0.44607843137254904,
+      "class_0_f1": 0.34535104364326374,
+      "class_0_support": 204,
+      "class_1_precision": 0.2391304347826087,
+      "class_1_recall": 0.3492063492063492,
+      "class_1_f1": 0.2838709677419355,
+      "class_1_support": 126,
+      "class_2_precision": 0.5826446280991735,
+      "class_2_recall": 0.33651551312649164,
+      "class_2_f1": 0.4266263237518911,
+      "class_2_support": 419,
+      "macro_ovr_auc": 0.5467401749273276
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.3337449933244326,
+        0.40186915887850466
+      ],
+      "balanced_accuracy": [
+        0.3379541421447922,
+        0.41585809012016367
+      ],
+      "class_0_f1": [
+        0.29554425837320575,
+        0.3904300085150201
+      ],
+      "class_0_precision": [
+        0.24332255520504734,
+        0.31746149498375015
+      ],
+      "class_0_recall": [
+        0.377328431372549,
+        0.5147058823529411
+      ],
+      "class_1_f1": [
+        0.22368315957625695,
+        0.3448275862068966
+      ],
+      "class_1_precision": [
+        0.1899369100366018,
+        0.29016412423654725
+      ],
+      "class_1_recall": [
+        0.2698412698412698,
+        0.42857142857142855
+      ],
+      "class_2_f1": [
+        0.3790446841294299,
+        0.4711149425287356
+      ],
+      "class_2_precision": [
+        0.5310068944227208,
+        0.634873232998101
+      ],
+      "class_2_recall": [
+        0.2911694510739857,
+        0.3818615751789976
+      ],
+      "macro_f1": [
+        0.3156430362800519,
+        0.38512348928819107
+      ],
+      "macro_ovr_auc": [
+        0.5141446368490583,
+        0.5779214395213946
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping."
+  },
+  {
+    "task_classes": 3,
+    "model": "rbf_svm",
+    "feature_set": "clinical_5",
+    "feature_dim": 5,
+    "best_inner_score": 0.512823542356761,
+    "best_params": {
+      "clf__C": 1,
+      "clf__gamma": "scale"
+    },
+    "threshold_f1_oof": null,
+    "threshold_sensitivity_0_90_oof": null,
+    "fit_seconds": 0.24612729996442795,
+    "metrics": {
+      "n": 749,
+      "accuracy": 0.6021361815754339,
+      "balanced_accuracy": 0.5503440304788052,
+      "macro_f1": 0.5400767421315367,
+      "confusion_matrix": [
+        [
+          138,
+          48,
+          18
+        ],
+        [
+          46,
+          41,
+          39
+        ],
+        [
+          50,
+          97,
+          272
+        ]
+      ],
+      "class_0_precision": 0.5897435897435898,
+      "class_0_recall": 0.6764705882352942,
+      "class_0_f1": 0.6301369863013698,
+      "class_0_support": 204,
+      "class_1_precision": 0.22043010752688172,
+      "class_1_recall": 0.3253968253968254,
+      "class_1_f1": 0.26282051282051283,
+      "class_1_support": 126,
+      "class_2_precision": 0.8267477203647416,
+      "class_2_recall": 0.649164677804296,
+      "class_2_f1": 0.7272727272727273,
+      "class_2_support": 419,
+      "macro_ovr_auc": 0.750203923821091
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.5660881174899867,
+        0.6341789052069426
+      ],
+      "balanced_accuracy": [
+        0.5129619230349259,
+        0.5883449461725818
+      ],
+      "class_0_f1": [
+        0.5827505827505828,
+        0.6754415204678362
+      ],
+      "class_0_precision": [
+        0.5458329183266932,
+        0.6403980613379946
+      ],
+      "class_0_recall": [
+        0.6078431372549019,
+        0.7401960784313726
+      ],
+      "class_1_f1": [
+        0.2033726523133303,
+        0.3234371495401967
+      ],
+      "class_1_precision": [
+        0.17204301075268819,
+        0.2727272727272727
+      ],
+      "class_1_recall": [
+        0.24603174603174602,
+        0.40476190476190477
+      ],
+      "class_2_f1": [
+        0.6921946981180906,
+        0.7584437740736953
+      ],
+      "class_2_precision": [
+        0.7935998642250383,
+        0.861113301787592
+      ],
+      "class_2_recall": [
+        0.6014319809069213,
+        0.6921241050119332
+      ],
+      "macro_f1": [
+        0.5065536200191959,
+        0.5749545026039813
+      ],
+      "macro_ovr_auc": [
+        0.721438643486219,
+        0.777841921740631
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping."
+  },
+  {
+    "task_classes": 3,
+    "model": "rbf_svm",
+    "feature_set": "pose_silhouette_105",
+    "feature_dim": 105,
+    "best_inner_score": 0.7032342047093135,
+    "best_params": {
+      "clf__C": 1,
+      "clf__gamma": 0.01
+    },
+    "threshold_f1_oof": null,
+    "threshold_sensitivity_0_90_oof": null,
+    "fit_seconds": 0.25315229990519583,
+    "metrics": {
+      "n": 749,
+      "accuracy": 0.7209612817089452,
+      "balanced_accuracy": 0.731864212139377,
+      "macro_f1": 0.6914191593793547,
+      "confusion_matrix": [
+        [
+          184,
+          13,
+          7
+        ],
+        [
+          39,
+          80,
+          7
+        ],
+        [
+          84,
+          59,
+          276
+        ]
+      ],
+      "class_0_precision": 0.5993485342019544,
+      "class_0_recall": 0.9019607843137255,
+      "class_0_f1": 0.7201565557729941,
+      "class_0_support": 204,
+      "class_1_precision": 0.5263157894736842,
+      "class_1_recall": 0.6349206349206349,
+      "class_1_f1": 0.5755395683453237,
+      "class_1_support": 126,
+      "class_2_precision": 0.9517241379310345,
+      "class_2_recall": 0.6587112171837709,
+      "class_2_f1": 0.7785613540197461,
+      "class_2_support": 419,
+      "macro_ovr_auc": 0.8931243524175468
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.6889185580774366,
+        0.7516688918558078
+      ],
+      "balanced_accuracy": [
+        0.6965902663107141,
+        0.767113603595774
+      ],
+      "class_0_f1": [
+        0.6857115800865801,
+        0.7535656306266418
+      ],
+      "class_0_precision": [
+        0.5607382598883134,
+        0.639469387755102
+      ],
+      "class_0_recall": [
+        0.8578431372549019,
+        0.9411764705882353
+      ],
+      "class_1_f1": [
+        0.5090876507005538,
+        0.6363867488443758
+      ],
+      "class_1_precision": [
+        0.4642857142857143,
+        0.5894039735099338
+      ],
+      "class_1_recall": [
+        0.5476190476190477,
+        0.7222222222222222
+      ],
+      "class_2_f1": [
+        0.7416971049783551,
+        0.8094690743571764
+      ],
+      "class_2_precision": [
+        0.9267380952380952,
+        0.9740764657646577
+      ],
+      "class_2_recall": [
+        0.6109785202863962,
+        0.7017303102625295
+      ],
+      "macro_f1": [
+        0.6560120580088028,
+        0.7246009178170789
+      ],
+      "macro_ovr_auc": [
+        0.8727564829241621,
+        0.9118937981429942
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping."
+  },
+  {
+    "task_classes": 3,
+    "model": "rbf_svm",
+    "feature_set": "spinetrace_110",
+    "feature_dim": 110,
+    "best_inner_score": 0.709353603225963,
+    "best_params": {
+      "clf__C": 100,
+      "clf__gamma": "scale"
+    },
+    "threshold_f1_oof": null,
+    "threshold_sensitivity_0_90_oof": null,
+    "fit_seconds": 0.23893089988268912,
+    "metrics": {
+      "n": 749,
+      "accuracy": 0.6795727636849133,
+      "balanced_accuracy": 0.6933872461739933,
+      "macro_f1": 0.6559218076215362,
+      "confusion_matrix": [
+        [
+          194,
+          6,
+          4
+        ],
+        [
+          54,
+          68,
+          4
+        ],
+        [
+          135,
+          37,
+          247
+        ]
+      ],
+      "class_0_precision": 0.5065274151436031,
+      "class_0_recall": 0.9509803921568627,
+      "class_0_f1": 0.6609880749574105,
+      "class_0_support": 204,
+      "class_1_precision": 0.6126126126126126,
+      "class_1_recall": 0.5396825396825397,
+      "class_1_f1": 0.5738396624472574,
+      "class_1_support": 126,
+      "class_2_precision": 0.9686274509803922,
+      "class_2_recall": 0.5894988066825776,
+      "class_2_f1": 0.7329376854599406,
+      "class_2_support": 419,
+      "macro_ovr_auc": 0.8990848293547331
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.6475300400534045,
+        0.7102803738317757
+      ],
+      "balanced_accuracy": [
+        0.660025087335385,
+        0.7281953831651993
+      ],
+      "class_0_f1": [
+        0.6342240852450853,
+        0.6885870617272001
+      ],
+      "class_0_precision": [
+        0.47825016063396875,
+        0.5363196620793023
+      ],
+      "class_0_recall": [
+        0.9215686274509803,
+        0.9754901960784313
+      ],
+      "class_1_f1": [
+        0.49781562348374575,
+        0.6413581223628692
+      ],
+      "class_1_precision": [
+        0.5365853658536586,
+        0.691606757728253
+      ],
+      "class_1_recall": [
+        0.4523809523809524,
+        0.626984126984127
+      ],
+      "class_2_f1": [
+        0.691954646103911,
+        0.7683453237410072
+      ],
+      "class_2_precision": [
+        0.9466178587922088,
+        0.9876555859137826
+      ],
+      "class_2_recall": [
+        0.5393794749403341,
+        0.6348448687350835
+      ],
+      "macro_f1": [
+        0.6205349958300821,
+        0.6895461530473151
+      ],
+      "macro_ovr_auc": [
+        0.8797750380221778,
+        0.9171485497739952
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping."
+  },
+  {
+    "task_classes": 3,
+    "model": "rbf_svm",
+    "feature_set": "pav_24",
+    "feature_dim": 24,
+    "best_inner_score": 0.5815598008060625,
+    "best_params": {
+      "clf__C": 100,
+      "clf__gamma": "scale"
+    },
+    "threshold_f1_oof": null,
+    "threshold_sensitivity_0_90_oof": null,
+    "fit_seconds": 0.24487440008670092,
+    "metrics": {
+      "n": 749,
+      "accuracy": 0.5914552736982643,
+      "balanced_accuracy": 0.5752020245913269,
+      "macro_f1": 0.5452455343162073,
+      "confusion_matrix": [
+        [
+          162,
+          16,
+          26
+        ],
+        [
+          53,
+          47,
+          26
+        ],
+        [
+          122,
+          63,
+          234
+        ]
+      ],
+      "class_0_precision": 0.4807121661721068,
+      "class_0_recall": 0.7941176470588235,
+      "class_0_f1": 0.5988909426987061,
+      "class_0_support": 204,
+      "class_1_precision": 0.373015873015873,
+      "class_1_recall": 0.373015873015873,
+      "class_1_f1": 0.373015873015873,
+      "class_1_support": 126,
+      "class_2_precision": 0.8181818181818182,
+      "class_2_recall": 0.5584725536992841,
+      "class_2_f1": 0.6638297872340425,
+      "class_2_support": 419,
+      "macro_ovr_auc": 0.7597307722686367
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.5567423230974633,
+        0.6261682242990654
+      ],
+      "balanced_accuracy": [
+        0.5356715883118031,
+        0.6125787699062653
+      ],
+      "class_0_f1": [
+        0.5630658100984047,
+        0.6340532671471528
+      ],
+      "class_0_precision": [
+        0.44787994254478714,
+        0.5158304409963249
+      ],
+      "class_0_recall": [
+        0.7401960784313726,
+        0.8480392156862745
+      ],
+      "class_1_f1": [
+        0.29309803780118304,
+        0.4461721611721611
+      ],
+      "class_1_precision": [
+        0.2999829931972789,
+        0.4453141412815126
+      ],
+      "class_1_recall": [
+        0.2857142857142857,
+        0.4603174603174603
+      ],
+      "class_2_f1": [
+        0.6237056252254546,
+        0.701414675900708
+      ],
+      "class_2_precision": [
+        0.7798460030356691,
+        0.8566311376795247
+      ],
+      "class_2_recall": [
+        0.5130668257756563,
+        0.6062052505966588
+      ],
+      "macro_f1": [
+        0.5068461592999222,
+        0.5814365461027172
+      ],
+      "macro_ovr_auc": [
+        0.7305095778518755,
+        0.7871391218340865
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping."
+  },
+  {
+    "task_classes": 3,
+    "model": "logistic",
+    "feature_set": "spinetrace_110",
+    "feature_dim": 110,
+    "best_inner_score": 0.6666114013085893,
+    "best_params": {
+      "clf__C": 0.1
+    },
+    "threshold_f1_oof": null,
+    "threshold_sensitivity_0_90_oof": null,
+    "fit_seconds": 0.08760569989681244,
+    "metrics": {
+      "n": 749,
+      "accuracy": 0.7383177570093458,
+      "balanced_accuracy": 0.7210452465260833,
+      "macro_f1": 0.6927748331672711,
+      "confusion_matrix": [
+        [
+          172,
+          23,
+          9
+        ],
+        [
+          41,
+          74,
+          11
+        ],
+        [
+          47,
+          65,
+          307
+        ]
+      ],
+      "class_0_precision": 0.6615384615384615,
+      "class_0_recall": 0.8431372549019608,
+      "class_0_f1": 0.7413793103448276,
+      "class_0_support": 204,
+      "class_1_precision": 0.4567901234567901,
+      "class_1_recall": 0.5873015873015873,
+      "class_1_f1": 0.5138888888888888,
+      "class_1_support": 126,
+      "class_2_precision": 0.9388379204892966,
+      "class_2_recall": 0.7326968973747017,
+      "class_2_f1": 0.8230563002680965,
+      "class_2_support": 419,
+      "macro_ovr_auc": 0.897805143488509
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.7076101468624834,
+        0.7703604806408545
+      ],
+      "balanced_accuracy": [
+        0.6858625218849143,
+        0.7572427413023018
+      ],
+      "class_0_f1": [
+        0.7017470607625536,
+        0.7792207792207793
+      ],
+      "class_0_precision": [
+        0.6197718631178707,
+        0.7063557654466746
+      ],
+      "class_0_recall": [
+        0.7892156862745098,
+        0.8921568627450981
+      ],
+      "class_1_f1": [
+        0.4516073028673835,
+        0.5753628776195227
+      ],
+      "class_1_precision": [
+        0.3988430704651803,
+        0.5178794642857142
+      ],
+      "class_1_recall": [
+        0.5,
+        0.6666666666666666
+      ],
+      "class_2_f1": [
+        0.7912087912087912,
+        0.8516188769414575
+      ],
+      "class_2_precision": [
+        0.913790537766831,
+        0.9616643942939703
+      ],
+      "class_2_recall": [
+        0.6873508353221957,
+        0.7732696897374701
+      ],
+      "macro_f1": [
+        0.6590066237327847,
+        0.7278502499167581
+      ],
+      "macro_ovr_auc": [
+        0.8796474312034935,
+        0.9148939173923558
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping."
+  },
+  {
+    "task_classes": 3,
+    "model": "linear_svm",
+    "feature_set": "spinetrace_110",
+    "feature_dim": 110,
+    "best_inner_score": 0.6898538597230672,
+    "best_params": {
+      "clf__C": 0.1
+    },
+    "threshold_f1_oof": null,
+    "threshold_sensitivity_0_90_oof": null,
+    "fit_seconds": 0.5152813999447972,
+    "metrics": {
+      "n": 749,
+      "accuracy": 0.7356475300400535,
+      "balanced_accuracy": 0.7017660949290881,
+      "macro_f1": 0.6770120560443141,
+      "confusion_matrix": [
+        [
+          184,
+          14,
+          6
+        ],
+        [
+          56,
+          59,
+          11
+        ],
+        [
+          62,
+          49,
+          308
+        ]
+      ],
+      "class_0_precision": 0.609271523178808,
+      "class_0_recall": 0.9019607843137255,
+      "class_0_f1": 0.7272727272727273,
+      "class_0_support": 204,
+      "class_1_precision": 0.48360655737704916,
+      "class_1_recall": 0.46825396825396826,
+      "class_1_f1": 0.47580645161290325,
+      "class_1_support": 126,
+      "class_2_precision": 0.9476923076923077,
+      "class_2_recall": 0.7350835322195705,
+      "class_2_f1": 0.8279569892473119,
+      "class_2_support": 419,
+      "macro_ovr_auc": 0.8956780022156764
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.7062750333778371,
+        0.7663551401869159
+      ],
+      "balanced_accuracy": [
+        0.6685947025322989,
+        0.7366116925423047
+      ],
+      "class_0_f1": [
+        0.6923040152963671,
+        0.7600040650406504
+      ],
+      "class_0_precision": [
+        0.5718954248366013,
+        0.6498358585858586
+      ],
+      "class_0_recall": [
+        0.8578431372549019,
+        0.9411764705882353
+      ],
+      "class_1_f1": [
+        0.40322268067016753,
+        0.5496228825157385
+      ],
+      "class_1_precision": [
+        0.4104324688035234,
+        0.5603548984853367
+      ],
+      "class_1_recall": [
+        0.38095238095238093,
+        0.5555555555555556
+      ],
+      "class_2_f1": [
+        0.7967335090587568,
+        0.8567674113009198
+      ],
+      "class_2_precision": [
+        0.9246277997364953,
+        0.9695168144863267
+      ],
+      "class_2_recall": [
+        0.6921241050119332,
+        0.7780429594272077
+      ],
+      "macro_f1": [
+        0.6436433232614409,
+        0.7122301605642901
+      ],
+      "macro_ovr_auc": [
+        0.8779839427798592,
+        0.9130534898309917
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping."
+  },
+  {
+    "task_classes": 3,
+    "model": "random_forest",
+    "feature_set": "spinetrace_110",
+    "feature_dim": 110,
+    "best_inner_score": 0.6427293206234865,
+    "best_params": {
+      "clf__max_depth": 8,
+      "clf__max_features": "sqrt",
+      "clf__min_samples_leaf": 8
+    },
+    "threshold_f1_oof": null,
+    "threshold_sensitivity_0_90_oof": null,
+    "fit_seconds": 10.995953900041059,
+    "metrics": {
+      "n": 749,
+      "accuracy": 0.6622162883845126,
+      "balanced_accuracy": 0.6275464309298368,
+      "macro_f1": 0.5932217623898172,
+      "confusion_matrix": [
+        [
+          194,
+          2,
+          8
+        ],
+        [
+          72,
+          38,
+          16
+        ],
+        [
+          116,
+          39,
+          264
+        ]
+      ],
+      "class_0_precision": 0.5078534031413613,
+      "class_0_recall": 0.9509803921568627,
+      "class_0_f1": 0.6621160409556314,
+      "class_0_support": 204,
+      "class_1_precision": 0.4810126582278481,
+      "class_1_recall": 0.30158730158730157,
+      "class_1_f1": 0.37073170731707317,
+      "class_1_support": 126,
+      "class_2_precision": 0.9166666666666666,
+      "class_2_recall": 0.630071599045346,
+      "class_2_f1": 0.7468175388967468,
+      "class_2_support": 419,
+      "macro_ovr_auc": 0.8594922604966015
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.6328437917222964,
+        0.6929238985313751
+      ],
+      "balanced_accuracy": [
+        0.5964604331523116,
+        0.659268507190731
+      ],
+      "class_0_f1": [
+        0.6349718803056027,
+        0.6891895779651264
+      ],
+      "class_0_precision": [
+        0.4806749241658241,
+        0.5376394943330427
+      ],
+      "class_0_recall": [
+        0.9215686274509803,
+        0.9803921568627451
+      ],
+      "class_1_f1": [
+        0.2901479312157393,
+        0.4522848231304304
+      ],
+      "class_1_precision": [
+        0.3823446794448116,
+        0.5866666666666667
+      ],
+      "class_1_recall": [
+        0.23015873015873015,
+        0.38095238095238093
+      ],
+      "class_2_f1": [
+        0.7077815154689926,
+        0.7800829875518672
+      ],
+      "class_2_precision": [
+        0.886986301369863,
+        0.9448570472003234
+      ],
+      "class_2_recall": [
+        0.5822792362768496,
+        0.6730310262529833
+      ],
+      "macro_f1": [
+        0.5570192245988096,
+        0.6297373142369981
+      ],
+      "macro_ovr_auc": [
+        0.8394342822311626,
+        0.8800152695437177
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping."
+  },
+  {
+    "task_classes": 3,
+    "model": "hist_gradient_boosting",
+    "feature_set": "spinetrace_110",
+    "feature_dim": 110,
+    "best_inner_score": 0.671411361475576,
+    "best_params": {
+      "clf__l2_regularization": 1.0,
+      "clf__learning_rate": 0.1,
+      "clf__max_leaf_nodes": 31
+    },
+    "threshold_f1_oof": null,
+    "threshold_sensitivity_0_90_oof": null,
+    "fit_seconds": 1.9236443999689072,
+    "metrics": {
+      "n": 749,
+      "accuracy": 0.6528704939919893,
+      "balanced_accuracy": 0.6344350256676524,
+      "macro_f1": 0.5954042844732662,
+      "confusion_matrix": [
+        [
+          189,
+          7,
+          8
+        ],
+        [
+          61,
+          47,
+          18
+        ],
+        [
+          82,
+          84,
+          253
+        ]
+      ],
+      "class_0_precision": 0.5692771084337349,
+      "class_0_recall": 0.9264705882352942,
+      "class_0_f1": 0.7052238805970149,
+      "class_0_support": 204,
+      "class_1_precision": 0.34057971014492755,
+      "class_1_recall": 0.373015873015873,
+      "class_1_f1": 0.3560606060606061,
+      "class_1_support": 126,
+      "class_2_precision": 0.9068100358422939,
+      "class_2_recall": 0.60381861575179,
+      "class_2_f1": 0.7249283667621776,
+      "class_2_support": 419,
+      "macro_ovr_auc": 0.8442272670957881
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.6221628838451269,
+        0.6836114819759678
+      ],
+      "balanced_accuracy": [
+        0.6018293680505882,
+        0.6678145800882007
+      ],
+      "class_0_f1": [
+        0.6741144216842541,
+        0.7360315447923158
+      ],
+      "class_0_precision": [
+        0.5370811107146898,
+        0.603907735566614
+      ],
+      "class_0_recall": [
+        0.8921568627450981,
+        0.9607843137254902
+      ],
+      "class_1_f1": [
+        0.28358065991879683,
+        0.42222443559096945
+      ],
+      "class_1_precision": [
+        0.27463652885052253,
+        0.4067272727272724
+      ],
+      "class_1_recall": [
+        0.2857142857142857,
+        0.4523809523809524
+      ],
+      "class_2_f1": [
+        0.685288034662341,
+        0.7606846473029045
+      ],
+      "class_2_precision": [
+        0.8736059479553904,
+        0.9370629370629371
+      ],
+      "class_2_recall": [
+        0.5560859188544153,
+        0.6515513126491647
+      ],
+      "macro_f1": [
+        0.5616564265173846,
+        0.629701970581701
+      ],
+      "macro_ovr_auc": [
+        0.8214645130827671,
+        0.8651496501360739
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping."
+  },
+  {
+    "task_classes": 2,
+    "model": "rbf_svm",
+    "feature_set": "spinetrace_110",
+    "feature_dim": 110,
+    "best_inner_score": 0.9393243504298271,
+    "best_params": {
+      "clf__C": 10,
+      "clf__gamma": 0.001
+    },
+    "threshold_f1_oof": 0.3506054123207436,
+    "threshold_sensitivity_0_90_oof": -0.03578084354770583,
+    "fit_seconds": 1.2520218000281602,
+    "metrics": {
+      "n": 749,
+      "accuracy": 0.8104138851802403,
+      "balanced_accuracy": 0.8451879834502608,
+      "macro_f1": 0.7904853833425263,
+      "confusion_matrix": [
+        [
+          188,
+          16
+        ],
+        [
+          126,
+          419
+        ]
+      ],
+      "class_0_precision": 0.5987261146496815,
+      "class_0_recall": 0.9215686274509803,
+      "class_0_f1": 0.7258687258687259,
+      "class_0_support": 204,
+      "class_1_precision": 0.9632183908045977,
+      "class_1_recall": 0.7688073394495413,
+      "class_1_f1": 0.8551020408163266,
+      "class_1_support": 545,
+      "roc_auc": 0.9392066918510523
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.7837116154873164,
+        0.8384512683578104
+      ],
+      "balanced_accuracy": [
+        0.8194864184205792,
+        0.8699661584817413
+      ],
+      "class_0_f1": [
+        0.694441823899371,
+        0.7592991950449942
+      ],
+      "class_0_precision": [
+        0.5636363636363636,
+        0.6388054683998207
+      ],
+      "class_0_recall": [
+        0.8823529411764706,
+        0.9558823529411765
+      ],
+      "class_1_f1": [
+        0.8317853457172343,
+        0.878391959798995
+      ],
+      "class_1_precision": [
+        0.945823927765237,
+        0.9789251731874682
+      ],
+      "class_1_recall": [
+        0.7321100917431193,
+        0.8036697247706422
+      ],
+      "macro_f1": [
+        0.7638023668475522,
+        0.8186545233687779
+      ],
+      "roc_auc": [
+        0.9212785572944774,
+        0.9552372279186903
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping.",
+    "task": "referral_positive_or_neutral_vs_negative"
+  },
+  {
+    "task_classes": 2,
+    "model": "rbf_svm",
+    "feature_set": "pav_24",
+    "feature_dim": 24,
+    "best_inner_score": 0.8306925528832222,
+    "best_params": {
+      "clf__C": 10,
+      "clf__gamma": "scale"
+    },
+    "threshold_f1_oof": 0.12490560187138566,
+    "threshold_sensitivity_0_90_oof": -0.6675852891525027,
+    "fit_seconds": 1.2516880999319255,
+    "metrics": {
+      "n": 749,
+      "accuracy": 0.7596795727636849,
+      "balanced_accuracy": 0.7597184745457817,
+      "macro_f1": 0.7270408163265306,
+      "confusion_matrix": [
+        [
+          155,
+          49
+        ],
+        [
+          131,
+          414
+        ]
+      ],
+      "class_0_precision": 0.541958041958042,
+      "class_0_recall": 0.7598039215686274,
+      "class_0_f1": 0.6326530612244898,
+      "class_0_support": 204,
+      "class_1_precision": 0.8941684665226782,
+      "class_1_recall": 0.7596330275229358,
+      "class_1_f1": 0.8214285714285714,
+      "class_1_support": 545,
+      "roc_auc": 0.8236913113869401
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.7289719626168224,
+        0.7903871829105474
+      ],
+      "balanced_accuracy": [
+        0.7244807969059183,
+        0.7918690411944594
+      ],
+      "class_0_f1": [
+        0.5905483163357179,
+        0.6720664365832615
+      ],
+      "class_0_precision": [
+        0.5016488469933255,
+        0.5855554046713742
+      ],
+      "class_0_recall": [
+        0.7009803921568627,
+        0.8137254901960784
+      ],
+      "class_1_f1": [
+        0.7951299657616517,
+        0.845931179800632
+      ],
+      "class_1_precision": [
+        0.8707053076970941,
+        0.9166666666666666
+      ],
+      "class_1_recall": [
+        0.7229357798165138,
+        0.7944954128440367
+      ],
+      "macro_f1": [
+        0.6943745911475134,
+        0.7588678338322249
+      ],
+      "roc_auc": [
+        0.7887025544162619,
+        0.856440681777298
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping.",
+    "task": "referral_positive_or_neutral_vs_negative"
+  },
+  {
+    "task_classes": 2,
+    "model": "rbf_svm",
+    "feature_set": "spinetrace_110",
+    "feature_dim": 110,
+    "best_inner_score": 0.9734103641456583,
+    "best_params": {
+      "clf__C": 10,
+      "clf__gamma": 0.001
+    },
+    "threshold_f1_oof": 0.1544995593735834,
+    "threshold_sensitivity_0_90_oof": -0.22103552688964578,
+    "fit_seconds": 1.1022711000405252,
+    "metrics": {
+      "n": 623,
+      "accuracy": 0.8539325842696629,
+      "balanced_accuracy": 0.8800891478309701,
+      "macro_f1": 0.8459282812223989,
+      "confusion_matrix": [
+        [
+          195,
+          9
+        ],
+        [
+          82,
+          337
+        ]
+      ],
+      "class_0_precision": 0.703971119133574,
+      "class_0_recall": 0.9558823529411765,
+      "class_0_f1": 0.8108108108108109,
+      "class_0_support": 204,
+      "class_1_precision": 0.9739884393063584,
+      "class_1_recall": 0.8042959427207638,
+      "class_1_f1": 0.8810457516339869,
+      "class_1_support": 419,
+      "roc_auc": 0.9602578501567691
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.826645264847512,
+        0.8812199036918138
+      ],
+      "balanced_accuracy": [
+        0.8559654171931302,
+        0.9041501415602039
+      ],
+      "class_0_f1": [
+        0.7811860940695297,
+        0.8421052631578947
+      ],
+      "class_0_precision": [
+        0.6644067796610169,
+        0.7470828301802406
+      ],
+      "class_0_recall": [
+        0.9264705882352942,
+        0.9803921568627451
+      ],
+      "class_1_f1": [
+        0.8567381020386304,
+        0.9043927648578811
+      ],
+      "class_1_precision": [
+        0.9576241177317905,
+        0.9886363636363636
+      ],
+      "class_1_recall": [
+        0.766109785202864,
+        0.8424821002386634
+      ],
+      "macro_f1": [
+        0.8193737516912569,
+        0.8735961833735468
+      ],
+      "roc_auc": [
+        0.9445455449482896,
+        0.9742655833216342
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping.",
+    "task": "legacy_positive_vs_negative"
+  },
+  {
+    "task_classes": 2,
+    "model": "rbf_svm",
+    "feature_set": "pav_24",
+    "feature_dim": 24,
+    "best_inner_score": 0.8943277310924371,
+    "best_params": {
+      "clf__C": 10,
+      "clf__gamma": "scale"
+    },
+    "threshold_f1_oof": 0.6559752713554516,
+    "threshold_sensitivity_0_90_oof": -0.5580047069577176,
+    "fit_seconds": 1.0620893000159413,
+    "metrics": {
+      "n": 623,
+      "accuracy": 0.666131621187801,
+      "balanced_accuracy": 0.7241213907997567,
+      "macro_f1": 0.6638791475586727,
+      "confusion_matrix": [
+        [
+          182,
+          22
+        ],
+        [
+          186,
+          233
+        ]
+      ],
+      "class_0_precision": 0.4945652173913043,
+      "class_0_recall": 0.8921568627450981,
+      "class_0_f1": 0.6363636363636364,
+      "class_0_support": 204,
+      "class_1_precision": 0.9137254901960784,
+      "class_1_recall": 0.5560859188544153,
+      "class_1_f1": 0.6913946587537092,
+      "class_1_support": 419,
+      "roc_auc": 0.8584046983948711
+    },
+    "sequence_stratified_bootstrap_95_ci": {
+      "accuracy": [
+        0.6324237560192616,
+        0.7014847512038521
+      ],
+      "balanced_accuracy": [
+        0.69251602789087,
+        0.7566642975806074
+      ],
+      "class_0_f1": [
+        0.6064685491099253,
+        0.6678446798762309
+      ],
+      "class_0_precision": [
+        0.46752757292958297,
+        0.5261702808188119
+      ],
+      "class_0_recall": [
+        0.8480392156862745,
+        0.9313725490196079
+      ],
+      "class_1_f1": [
+        0.6534335924694422,
+        0.7311537465363143
+      ],
+      "class_1_precision": [
+        0.8804661354581673,
+        0.9457388565891472
+      ],
+      "class_1_recall": [
+        0.5107398568019093,
+        0.6062052505966588
+      ],
+      "macro_f1": [
+        0.6313214117758634,
+        0.6980783675525208
+      ],
+      "roc_auc": [
+        0.8264501146520661,
+        0.8899696990968227
+      ]
+    },
+    "ci_caveat": "Sequence-level descriptive bootstrap; participant-clustered CI was impossible without participant mapping.",
+    "task": "legacy_positive_vs_negative"
+  },
+  {
+    "task_classes": 3,
+    "model": "DTW-kNN",
+    "feature_set": "25-step shoulder/hip trajectories",
+    "best_validation_macro_f1": 0.433853617543988,
+    "warping_window": 4,
+    "k": 1,
+    "templates": 222,
+    "template_rule": "class-balanced random subset of training sequences only",
+    "elapsed_seconds_including_tuning": 1.6173690999858081,
+    "metrics": {
+      "n": 749,
+      "accuracy": 0.5020026702269693,
+      "balanced_accuracy": 0.5064508964551081,
+      "macro_f1": 0.473012687728533,
+      "confusion_matrix": [
+        [
+          84,
+          73,
+          47
+        ],
+        [
+          23,
+          74,
+          29
+        ],
+        [
+          69,
+          132,
+          218
+        ]
+      ],
+      "class_0_precision": 0.4772727272727273,
+      "class_0_recall": 0.4117647058823529,
+      "class_0_f1": 0.4421052631578947,
+      "class_0_support": 204,
+      "class_1_precision": 0.26523297491039427,
+      "class_1_recall": 0.5873015873015873,
+      "class_1_f1": 0.3654320987654321,
+      "class_1_support": 126,
+      "class_2_precision": 0.7414965986394558,
+      "class_2_recall": 0.5202863961813843,
+      "class_2_f1": 0.6115007012622721,
+      "class_2_support": 419,
+      "macro_ovr_auc": 0.6566290173192731
+    }
+  }
+]

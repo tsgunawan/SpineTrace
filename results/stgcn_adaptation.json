@@ -1,0 +1,201 @@
+{
+  "partition": {
+    "train": {
+      "positive": 74,
+      "neutral": 74,
+      "negative": 596,
+      "total": 744,
+      "positive_binary": 74,
+      "nonpositive_binary": 670
+    },
+    "test": {
+      "positive": 419,
+      "neutral": 126,
+      "negative": 204,
+      "total": 749,
+      "positive_binary": 419,
+      "nonpositive_binary": 330
+    }
+  },
+  "participant_mapping": "unavailable; sequence-level partition only",
+  "seeds": [
+    {
+      "seed": 0,
+      "best_validation_macro_f1": 0.52193770589997,
+      "best_epoch": 4,
+      "metrics": {
+        "n": 749,
+        "accuracy": 0.6408544726301736,
+        "balanced_accuracy": 0.596571988646957,
+        "macro_f1": 0.5808979829123714,
+        "confusion_matrix": [
+          [
+            159,
+            18,
+            27
+          ],
+          [
+            35,
+            44,
+            47
+          ],
+          [
+            52,
+            90,
+            277
+          ]
+        ],
+        "class_0_precision": 0.6463414634146342,
+        "class_0_recall": 0.7794117647058824,
+        "class_0_f1": 0.7066666666666667,
+        "class_0_support": 204,
+        "class_1_precision": 0.2894736842105263,
+        "class_1_recall": 0.3492063492063492,
+        "class_1_f1": 0.31654676258992803,
+        "class_1_support": 126,
+        "class_2_precision": 0.7891737891737892,
+        "class_2_recall": 0.6610978520286396,
+        "class_2_f1": 0.7194805194805195,
+        "class_2_support": 419,
+        "macro_ovr_auc": 0.7701854172971351
+      },
+      "training_seconds": 2.9390843000728637,
+      "parameters": 215945,
+      "model_only_batch1_ms_median": 0.740199931897223,
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "confidence_handling": "retained as third input channel",
+      "model_scope": "task-specific compact ST-GCN adaptation; not the original action-recognition benchmark",
+      "flops": "not reported because no independently validated counter was available"
+    },
+    {
+      "seed": 1,
+      "best_validation_macro_f1": 0.7050277430024265,
+      "best_epoch": 51,
+      "metrics": {
+        "n": 749,
+        "accuracy": 0.7757009345794392,
+        "balanced_accuracy": 0.688460215695931,
+        "macro_f1": 0.6803909569042741,
+        "confusion_matrix": [
+          [
+            186,
+            7,
+            11
+          ],
+          [
+            49,
+            38,
+            39
+          ],
+          [
+            51,
+            11,
+            357
+          ]
+        ],
+        "class_0_precision": 0.6503496503496503,
+        "class_0_recall": 0.9117647058823529,
+        "class_0_f1": 0.7591836734693878,
+        "class_0_support": 204,
+        "class_1_precision": 0.6785714285714286,
+        "class_1_recall": 0.30158730158730157,
+        "class_1_f1": 0.4175824175824176,
+        "class_1_support": 126,
+        "class_2_precision": 0.8771498771498771,
+        "class_2_recall": 0.8520286396181385,
+        "class_2_f1": 0.864406779661017,
+        "class_2_support": 419,
+        "macro_ovr_auc": 0.9081690927950444
+      },
+      "training_seconds": 7.098833400057629,
+      "parameters": 215945,
+      "model_only_batch1_ms_median": 0.734149944037199,
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "confidence_handling": "retained as third input channel",
+      "model_scope": "task-specific compact ST-GCN adaptation; not the original action-recognition benchmark",
+      "flops": "not reported because no independently validated counter was available"
+    },
+    {
+      "seed": 2,
+      "best_validation_macro_f1": 0.6153267088226437,
+      "best_epoch": 17,
+      "metrics": {
+        "n": 749,
+        "accuracy": 0.7142857142857143,
+        "balanced_accuracy": 0.6962910595158244,
+        "macro_f1": 0.6726063562512318,
+        "confusion_matrix": [
+          [
+            175,
+            19,
+            10
+          ],
+          [
+            29,
+            67,
+            30
+          ],
+          [
+            21,
+            105,
+            293
+          ]
+        ],
+        "class_0_precision": 0.7777777777777778,
+        "class_0_recall": 0.8578431372549019,
+        "class_0_f1": 0.8158508158508159,
+        "class_0_support": 204,
+        "class_1_precision": 0.3507853403141361,
+        "class_1_recall": 0.5317460317460317,
+        "class_1_f1": 0.4227129337539432,
+        "class_1_support": 126,
+        "class_2_precision": 0.8798798798798799,
+        "class_2_recall": 0.6992840095465394,
+        "class_2_f1": 0.7792553191489362,
+        "class_2_support": 419,
+        "macro_ovr_auc": 0.8754000170722772
+      },
+      "training_seconds": 3.539295499911532,
+      "parameters": 215945,
+      "model_only_batch1_ms_median": 0.7398499874398112,
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "confidence_handling": "retained as third input channel",
+      "model_scope": "task-specific compact ST-GCN adaptation; not the original action-recognition benchmark",
+      "flops": "not reported because no independently validated counter was available"
+    }
+  ],
+  "summary": {
+    "accuracy": {
+      "mean": 0.7102803738317758,
+      "sd_optimization_seeds": 0.06751239989196543
+    },
+    "balanced_accuracy": {
+      "mean": 0.6604410879529041,
+      "sd_optimization_seeds": 0.05545067099095906
+    },
+    "macro_f1": {
+      "mean": 0.644631765355959,
+      "sd_optimization_seeds": 0.05533214499960003
+    },
+    "macro_ovr_auc": {
+      "mean": 0.8512515090548188,
+      "sd_optimization_seeds": 0.07209186157660255
+    },
+    "class_0_recall": {
+      "mean": 0.8496732026143791,
+      "sd_optimization_seeds": 0.06655363351116438
+    },
+    "class_1_recall": {
+      "mean": 0.39417989417989413,
+      "sd_optimization_seeds": 0.12149166670058238
+    },
+    "class_2_recall": {
+      "mean": 0.7374701670644391,
+      "sd_optimization_seeds": 0.1010310763175023
+    }
+  },
+  "uncertainty_note": "SD across optimization seeds on one fixed test set is not an independent-sample confidence interval."
+}

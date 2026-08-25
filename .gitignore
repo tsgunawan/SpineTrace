@@ -1,0 +1,24 @@
+# Data and derived cache are not redistributable.
+dataset/
+cache/
+tables/
+
+# Recreated fitted models and local runtime output.
+results/*.joblib
+results/*.npy
+results/*.pt
+results/*.pth
+
+# Python and notebook artifacts.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editor and operating-system files.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,84 @@
+% SpineTrace workflow: preserves the numbered, two-row v5 Fig. 1 structure,
+% but uses only claims supported by the audited v8 evidence.
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,backgrounds}
+\definecolor{navy}{HTML}{12305A}
+\definecolor{bluefill}{HTML}{EAF2FB}
+\definecolor{orangefill}{HTML}{FFF0E3}
+\definecolor{greenfill}{HTML}{EAF6EA}
+\definecolor{amberfill}{HTML}{FFF8DC}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Latex]
+\tikzset{
+  input/.style={trapezium,trapezium left angle=72,trapezium right angle=108,draw=orange!70!black,thick,fill=orangefill,text width=2.2cm,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  box/.style={rectangle,rounded corners=3pt,draw=navy,thick,fill=bluefill,text width=2.5cm,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  wide/.style={rectangle,rounded corners=3pt,draw=navy,thick,fill=bluefill,text width=3.0cm,align=center,font=\scriptsize\sffamily,inner sep=3pt},
+  eval/.style={rectangle,rounded corners=3pt,draw=green!50!black,thick,fill=greenfill,text width=5.5cm,align=center,font=\scriptsize\sffamily,inner sep=4pt},
+  audit/.style={rectangle,rounded corners=3pt,draw=orange!65!black,thick,dashed,fill=amberfill,text width=3.8cm,align=left,font=\scriptsize\sffamily,inner sep=4pt},
+  note/.style={rectangle,rounded corners=3pt,draw=orange!65!black,thick,dashed,fill=amberfill,text width=2.5cm,align=left,font=\tiny\sffamily,inner sep=3pt},
+  stage/.style={font=\scriptsize\bfseries\sffamily,color=navy,align=center},
+  flow/.style={-Latex,thick,draw=navy},
+  line/.style={thick,draw=navy},
+  support/.style={-Latex,thick,dashed,draw=orange!70!black}
+}
+% Numbered columns from the original v5 block diagram.
+\node[stage] at (0,3.35) {1. Input};
+\node[stage] at (2.8,3.35) {2. Pose \& Silhouette\\Representation};
+\node[stage] at (5.8,3.35) {3. Feature Engineering};
+\node[stage] at (9.3,3.35) {4. Feature Fusion};
+\node[stage] at (12.7,3.35) {5. Classification};
+\node[stage] at (16.2,3.35) {6. Decision};
+\node[stage] at (19.7,3.35) {7. Research Output};
+
+\node[input] (input) at (0,1.35) {\textbf{Released Scoliosis1K}\\300-frame sequence};
+\node[box] (repr) at (2.8,1.35) {\textbf{Released representation}\\ViTPose 17-keypoint pose + silhouette};
+\node[box] (pose) at (5.8,2.05) {\textbf{Temporal pose}\\mean $\mu$ + SD $\sigma$\\102-D};
+\node[box] (sil) at (5.8,0.55) {\textbf{Silhouette control}\\area and mass asymmetry\\3-D};
+\node[box] (post) at (5.8,-0.95) {\textbf{Postural / PAV controls}\\v5 5-D; PAV 24-D\\tested separately};
+\node[wide] (fusion) at (9.3,1.35) {\textbf{Feature-set comparison}\\51-D pose; 102-D pose $\mu+\sigma$\\105-D pose+silhouette; 110-D full};
+\node[box] (model) at (12.7,1.35) {\textbf{RBF-SVM baseline}\\plus classical and compact\\ST-GCN comparators};
+\node[diamond,aspect=1.55,draw=navy,thick,fill=amberfill,text width=1.65cm,align=center,font=\scriptsize\sffamily,inner sep=2pt] (decision) at (16.2,1.35) {\textbf{Three classes}\\negative\\neutral\\positive};
+\node[wide,fill=greenfill,draw=green!50!black] (output) at (19.7,1.35) {\textbf{Research screening output}\\clinician review only;\\not a diagnosis};
+
+\draw[flow] (input.east) -- (repr.west);
+\draw[line] (repr.east) -- (4.25,1.35);
+\draw[flow] (4.25,1.35) -- (4.25,2.05) -- (pose.west);
+\draw[flow] (4.25,1.35) -- (sil.west);
+\draw[flow] (4.25,1.35) -- (4.25,-0.95) -- (post.west);
+% Shared fan-in bus; PAV/postural controls are not fused into every model.
+\coordinate (fbus) at (7.4,1.35);
+\draw[line] (pose.east) -- (fbus |- pose.east) -- (fbus);
+\draw[line] (sil.east) -- (fbus |- sil.east) -- (fbus);
+\draw[flow] (fbus) -- (fusion.west);
+\draw[support] (post.east) -- (7.4,-0.95) -- (7.4,-1.75) -- (10.7,-1.75) -- (10.7,-3.05);
+\draw[flow] (fusion.east) -- (model.west);
+\draw[flow] (model.east) -- (decision.west);
+\draw[flow] (decision.east) -- (output.west);
+
+% Lower evaluation and audit row from the original v5 Figure 1.
+\node[stage] at (10.5,-2.15) {8. Evidence-Controlled Evaluation};
+\node[eval] (eval) at (10.5,-3.55) {\textbf{Sequence-level protocol}\\744 train / 749 test; five-fold training-only tuning\\three-class macro-F1, balanced accuracy, macro OVR-AUC\\class-specific recall and fixed-test sequence bootstrap};
+\node[stage] at (16.8,-2.15) {9. Critical Analysis};
+\node[audit] (audit) at (16.8,-3.55) {\textbf{Analysis only}\\• neutral-class errors\\• feature removal and permutation attribution\\• coordinate noise and frame loss\\• real-sequence qualitative comparison};
+\draw[line] (model.south) -- (12.7,-2.55);
+\draw[flow] (12.7,-2.55) -- (eval.north);
+\draw[support] (eval.east) -- (audit.west);
+
+\node[note] (limit) at (0,-1.75) {\textbf{Claim boundary}\\Raw RGB and participant mapping unavailable: no MediaPipe transfer, participant-level, or end-to-end latency claim.};
+\draw[support] (input.south) -- (input.south |- limit.north) -- (limit.north);
+
+% Legend bar, retained from v5.
+\draw[gray] (-1.4,-5.0) -- (21.2,-5.0);
+\node[rectangle,draw=orange!70!black,fill=orangefill,minimum width=.36cm,minimum height=.25cm] at (-.8,-5.45) {};
+\node[font=\tiny\sffamily,anchor=west] at (-.52,-5.45) {Input / output};
+\node[rectangle,draw=navy,fill=bluefill,minimum width=.36cm,minimum height=.25cm] at (3.0,-5.45) {};
+\node[font=\tiny\sffamily,anchor=west] at (3.28,-5.45) {Feature processing};
+\node[rectangle,draw=green!50!black,fill=greenfill,minimum width=.36cm,minimum height=.25cm] at (7.2,-5.45) {};
+\node[font=\tiny\sffamily,anchor=west] at (7.48,-5.45) {Evaluation / output};
+\draw[flow] (11.2,-5.45) -- +(0.65,0);
+\node[font=\tiny\sffamily,anchor=west] at (11.95,-5.45) {Inference path};
+\draw[support] (15.0,-5.45) -- +(0.65,0);
+\node[font=\tiny\sffamily,anchor=west] at (15.75,-5.45) {Analysis / limitation};
+\end{tikzpicture}
+\end{document}

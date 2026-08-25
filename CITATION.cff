@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use SpineTrace, please cite the associated manuscript and Scoliosis1K."
+title: "SpineTrace: Interpretable Video-Based Scoliosis Screening"
+version: "8.0"
+date-released: 2026-08-25
+license: MIT
+authors:
+  - family-names: Gunawan
+    given-names: Teddy Surya
+repository-code: "https://github.com/tsgunawan/SpineTrace"
